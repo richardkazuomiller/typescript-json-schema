@@ -678,10 +678,10 @@ p-locate@^5.0.0:
   dependencies:
     p-limit "^3.0.2"
 
-path-equal@^1.1.2:
-  version "1.2.2"
-  resolved "https://registry.yarnpkg.com/path-equal/-/path-equal-1.2.2.tgz#fa2997f0a829de22ec8f5f86461ca5590d49b832"
-  integrity sha512-AUJvbcle1Zgb1TgtftHYknlrgrSYyI1ytrYgSbKUHSybwqUDnbD2cw9PIWivuMvsN+GTXmr/DRN4VBXpHG6aGg==
+path-equal@^1.2.9:
+  version "1.2.9"
+  resolved "https://registry.yarnpkg.com/path-equal/-/path-equal-1.2.9.tgz#a9186ea0907c9148f83c6ee7a9ce810567bd961f"
+  integrity sha512-Haq/ZQIRQUOJVlfJmGO40pNo0PGwXWsoPlxM4k1cMtEFUZFT30gnwWbAGLqqqOAfQb8Nf9hFlhNXr+ahaNfrDw==
 
 path-exists@^4.0.0:
   version "4.0.0"
